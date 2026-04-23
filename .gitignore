@@ -1,0 +1,4 @@
+.env
+node_modules/
+storage/responded.json
+storage/cooldown.json
